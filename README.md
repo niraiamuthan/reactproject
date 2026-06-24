@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -72,3 +73,6 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/t
 =======
 # Reactdotolist
 >>>>>>> e5210a879c464973f97a0623d5d228ea108bf6e1
+=======
+# Reactdotolist
+>>>>>>> 91fb547b4df59cb0a3c28eac9e39c14e7e8e4509
