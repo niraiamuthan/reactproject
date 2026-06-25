@@ -10,7 +10,7 @@ import Searchitem from './Searchitem';
 function App() {
   const [items, setItems]=useState(JSON.parse(localStorage.getItem('todo_list')));
 
-    const [newItem, setNewItem]=useState('')
+    const [newItem, setNewItem]=useState([])
     const  [search,setSearch ]=useState('')
 
     const addItem=(item)=>{
@@ -51,11 +51,13 @@ function App() {
           setSearch={setSearch}
         />
         <Content
-          items={items.filter(item => ((item.item).toLowerCase()).includes(search.toLowerCase()))}
-          setItem={setItems}
-          handelCheck={handelCheck}
-          handleDelete={handleDelete}
-        />
+            items={(items || []).filter(item =>
+              item.item.toLowerCase().includes(search.toLowerCase())
+            )}
+            setItem={setItems}
+            handelCheck={handelCheck}
+            handleDelete={handleDelete}
+          />
         <Footer
           length={items.length}
         />
